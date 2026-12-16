@@ -1,0 +1,13 @@
+{
+  "rows_raw": 3788892,
+  "rows_after_dropna": 3788892,
+  "rows_after_negative_removed": 3788892,
+  "duplicate_station_timestamp_rows": 0,
+  "smallest_gaps_minutes": [
+    10,
+    430
+  ],
+  "stations": 302,
+  "date_min": "2017-05-01 06:00:00",
+  "date_max": "2017-08-31 22:50:00"
+}
